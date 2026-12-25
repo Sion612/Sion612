@@ -18,7 +18,7 @@ Paste `Resets in 2h 15m` and switch time zones to see the same instant on two cl
 
 | Question | Materials |
 | --- | --- |
-| How do custom instructions and skills affect a coding agent's work? | [Agentic Coding Benchmark](https://github.com/Sion612/agentic-coding-benchmark) · tasks, submissions and reproducibility checks |
+| Can a coding agent fix a deadline bug and explain what it verified in 20 minutes? | [Read the first-pass study](https://github.com/Sion612/agentic-coding-benchmark/tree/main/results/004-maintenance) · [All benchmark tasks](https://github.com/Sion612/agentic-coding-benchmark) |
 | Which pelican riding a bicycle would you pick before seeing the model names? | [Shuffle the gallery](https://sion612.github.io/pelican-svg-benchmark/#shuffle) · [10 original SVGs and run notes](https://github.com/Sion612/pelican-svg-benchmark) |
 
 ## Selected open source contributions
