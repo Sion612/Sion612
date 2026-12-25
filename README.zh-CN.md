@@ -19,7 +19,7 @@
 | 想回答的问题 | 可以查阅的材料 |
 | --- | --- |
 | 自定义指令和技能会怎样影响编程智能体的交付？ | [Agentic Coding Benchmark](https://github.com/Sion612/agentic-coding-benchmark) 收录了任务、原始交付和复核方法。 |
-| 同一句提示词，模型能画出多少种骑自行车的鹈鹕？ | [Pelican SVG Benchmark](https://github.com/Sion612/pelican-svg-benchmark) 保留了提示词、原始 SVG 和对照画廊。 |
+| 先不看模型名，你会选哪只骑自行车的鹈鹕？ | [随机看图，原位揭晓](https://sion612.github.io/pelican-svg-benchmark/#shuffle) · [10 份原始 SVG 和生成记录](https://github.com/Sion612/pelican-svg-benchmark) |
 
 ## 部分已合并的开源贡献
 

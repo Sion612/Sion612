@@ -19,7 +19,7 @@ Paste `Resets in 2h 15m` and switch time zones to see the same instant on two cl
 | Question | Materials |
 | --- | --- |
 | How do custom instructions and skills affect a coding agent's work? | [Agentic Coding Benchmark](https://github.com/Sion612/agentic-coding-benchmark) · tasks, submissions and reproducibility checks |
-| How many ways can a model draw a pelican riding a bicycle? | [Pelican SVG Benchmark](https://github.com/Sion612/pelican-svg-benchmark) · one prompt, original SVGs and a comparison gallery |
+| Which pelican riding a bicycle would you pick before seeing the model names? | [Shuffle the gallery](https://sion612.github.io/pelican-svg-benchmark/#shuffle) · [10 original SVGs and run notes](https://github.com/Sion612/pelican-svg-benchmark) |
 
 ## Selected open source contributions
 
