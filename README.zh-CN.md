@@ -10,7 +10,7 @@
 
 把草稿和作业要求逐项对照，回到原文检查依据，再把勾选和笔记保存到本地。想先看效果，可以直接点 **开始检查 → 填入示例 → 核对要求**，全程不用上传文件。
 
-**[WhenReset](https://sion612.github.io/whenreset/)** · [手动换算](https://sion612.github.io/whenreset/offline/) · [下载预览版](https://github.com/Sion612/whenreset/releases/tag/v0.2.0-preview.5) · [源码](https://github.com/Sion612/whenreset)
+**[WhenReset](https://sion612.github.io/whenreset/)** · [手动换算](https://sion612.github.io/whenreset/offline/) · [下载预览版](https://github.com/Sion612/whenreset/releases) · [源码](https://github.com/Sion612/whenreset)
 
 粘贴 `Resets in 2h 15m`，切换时区，就能看到同一时刻在两个地区分别是几点。下载离线版后，断网也能使用。
 
@@ -27,4 +27,4 @@
 - [Editor.js #3033](https://github.com/codex-team/editor.js/pull/3033) 将保存失败传递给调用方，方便应用处理错误。
 - [unplugin #642](https://github.com/unjs/unplugin/pull/642) 说明 Vite 开发模式和 webpack 监听模式下 `buildEnd` 的触发时机。
 
-[查看其他已合并的上游贡献](https://github.com/pulls?q=is%3Apr+author%3ASion612+is%3Amerged+-user%3ASion612)
+[查看其他已合并的上游贡献](https://github.com/search?q=is%3Apr+author%3ASion612+is%3Amerged+-user%3ASion612&type=pullrequests)

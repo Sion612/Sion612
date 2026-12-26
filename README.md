@@ -10,7 +10,7 @@ I build browser tools for checking coursework and reading reset notices. I also 
 
 Compare a draft with the original assignment brief, follow a requirement back to its source and save a private checklist. To try it without uploading anything, choose **Start check → Use example → Review requirements**.
 
-**[WhenReset](https://sion612.github.io/whenreset/)** · [Manual calculator](https://sion612.github.io/whenreset/offline/) · [Downloads](https://github.com/Sion612/whenreset/releases/tag/v0.2.0-preview.5) · [Source](https://github.com/Sion612/whenreset)
+**[WhenReset](https://sion612.github.io/whenreset/)** · [Manual calculator](https://sion612.github.io/whenreset/offline/) · [Downloads](https://github.com/Sion612/whenreset/releases) · [Source](https://github.com/Sion612/whenreset)
 
 Paste `Resets in 2h 15m` and switch time zones to see the same instant on two clocks. The downloadable offline edition works without a connection.
 
@@ -27,4 +27,4 @@ Paste `Resets in 2h 15m` and switch time zones to see the same instant on two cl
 - [Editor.js #3033](https://github.com/codex-team/editor.js/pull/3033) propagates save failures to callers so applications can handle them.
 - [unplugin #642](https://github.com/unjs/unplugin/pull/642) documents when `buildEnd` runs in Vite development and webpack watch mode.
 
-[Browse merged contributions](https://github.com/pulls?q=is%3Apr+author%3ASion612+is%3Amerged+-user%3ASion612)
+[Browse merged contributions](https://github.com/search?q=is%3Apr+author%3ASion612+is%3Amerged+-user%3ASion612&type=pullrequests)
